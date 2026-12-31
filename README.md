@@ -49,6 +49,34 @@ Part of Python's standard library. No external installation required.
 - ISO 8601 provides standardized datetime formatting.
 - UTC provides a common reference time for distributed systems.
 
+## Practical Examples (21–30)
+
+| # | Example | Purpose |
+|---|---|---|
+| 21 | Time zone conversion | Convert UTC into regional time zones |
+| 22 | Naive vs aware | Understand timezone-aware datetime objects |
+| 23 | Validate date | Handle invalid dates using exceptions |
+| 24 | Timestamped filename | Generate timestamped filenames |
+| 25 | File modification date | Combine os and datetime modules |
+| 26 | Subscription expiry | Calculate and validate expiration dates |
+| 27 | Weekly schedule | Generate dates using loops and timedelta |
+| 28 | Workdays | Filter weekends using conditions |
+| 29 | Sort events | Sort datetime objects chronologically |
+| 30 | Deadline tracker | Calculate remaining days for multiple tasks |
+
+## Practical Takeaways
+
+- Modules can be combined to solve larger problems.
+- Object types determine available attributes and methods.
+- Operations can return objects without explicitly constructing them.
+- Loops automatically assign collection items to loop variables.
+- Dictionaries can be traversed using items().
+- type(), dir() and help() allow developers to inspect objects.
+- Timezone-aware UTC timestamps are useful for backend systems.
+
+## Project Status
+
+Completed: 30/30 examples.
 
 ## Key Takeaways
 
